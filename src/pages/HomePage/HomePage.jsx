@@ -6,6 +6,7 @@ import Services from '../../components/Services/Services';
 import Footer from '../../components/Footer/Footer';
 import Contact from "../../components/Contact/Contact";
 import About from '../../components/About/About';
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 export default function HomePage() {
   return (
