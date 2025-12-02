@@ -1,0 +1,20 @@
+/* HomePage styles */
+.portfolio10-homepage-main { padding: 36px 0; flex: 1 0 auto; }
+
+.portfolio10-hero { margin-bottom: 40px; }
+.portfolio10-hero-inner { display:flex; gap:28px; align-items:center; justify-content:space-between; }
+.portfolio10-hero-text { flex:1; max-width:640px; }
+.portfolio10-hero-title { font-size:28px; margin-bottom:12px; }
+.portfolio10-hero-desc { line-height:1.6; margin-bottom:18px; color:#334155; }
+.portfolio10-hero-cta { display:flex; gap:12px; }
+
+.portfolio10-btn { background:#0f1724; color:#fff; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600; display:inline-block; }
+.portfolio10-btn.outline { background:transparent; color:#0f1724; border:2px solid #0f1724; }
+
+.portfolio10-hero-image img { width:320px; height:auto; border-radius:12px; object-fit:cover; }
+
+/* Responsive */
+@media (max-width:900px){
+  .portfolio10-hero-inner { flex-direction:column-reverse; text-align:center; }
+  .portfolio10-hero-image img { width:220px; }
+}

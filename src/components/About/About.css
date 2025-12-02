@@ -1,0 +1,11 @@
+.portfolio10-about { padding: 28px 0; }
+.portfolio10-about-title { font-size: 20px; margin-bottom: 10px; }
+
+.portfolio10-about-desc {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  color: #475569;
+  line-height: 1.6;
+}

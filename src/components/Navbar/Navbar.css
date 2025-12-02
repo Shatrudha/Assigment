@@ -1,0 +1,16 @@
+.portfolio10-navbar { background:transparent; padding:10px 0; }
+.portfolio10-navbar-inner { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.portfolio10-navbar-logo { font-weight:700; text-decoration:none; color:#0f1724; }
+.portfolio10-navbar-links { display:flex; gap:14px; align-items:center; }
+.portfolio10-navbar-link { color:#0f1724; text-decoration:none; font-weight:600; padding:6px 8px; border-radius:6px; }
+.portfolio10-navbar-link.portfolio10-cta { border:1px solid #0f1724; padding:8px 10px; }
+
+/* Toggle - hidden on desktop */
+.portfolio10-navbar-toggle { display:none; background:transparent; border:none; font-size:20px; cursor:pointer; }
+
+/* Mobile */
+@media (max-width:900px){
+  .portfolio10-navbar-toggle { display:block; }
+  .portfolio10-navbar-links { position: absolute; top:66px; right:16px; background:#fff; flex-direction:column; padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(16,24,40,0.08); display:none; }
+  .portfolio10-navbar-links.open { display:flex; }
+}

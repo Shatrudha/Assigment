@@ -1,0 +1,37 @@
+/* Contact section spacing */
+.portfolio10-contact {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.portfolio10-contact > * {
+  width: 380px;
+  text-align: left;
+}
+
+/* Title */
+.portfolio10-contact-title {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+/* Contact Box */
+.portfolio10-contact-box {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+.portfolio10-contact-text {
+  margin-bottom: 10px;
+  color: #475569;
+}
+
+.portfolio10-contact-email {
+  font-weight: 600;
+  color: #0f172a;
+}

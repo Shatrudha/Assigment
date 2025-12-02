@@ -1,0 +1,50 @@
+.mytemplate-footer {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.mytemplate-footer-container {
+  max-width: 900px;
+  text-align: center;
+}
+
+.mytemplate-footer-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.mytemplate-footer-subtitle {
+  font-size: 18px;
+  opacity: 0.7;
+  margin-bottom: 25px;
+}
+
+.mytemplate-footer-email {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.mytemplate-footer-bottom {
+  font-size: 15px;
+  opacity: 0.6;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .mytemplate-footer-title {
+    font-size: 26px;
+  }
+
+  .mytemplate-footer-email {
+    font-size: 18px;
+  }
+}

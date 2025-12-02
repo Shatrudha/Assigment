@@ -1,0 +1,10 @@
+.portfolio10-services { padding:28px 0; }
+.portfolio10-services-title { font-size:20px; margin-bottom:12px; }
+.portfolio10-services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.portfolio10-service-card { background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(16,24,40,0.06); }
+.portfolio10-service-title { font-size:16px; margin-bottom:8px; }
+.portfolio10-service-desc { color:#475569; }
+
+/* Responsive */
+@media (max-width:1000px) { .portfolio10-services-grid{grid-template-columns:repeat(2,1fr);} }
+@media (max-width:600px) { .portfolio10-services-grid{grid-template-columns:1fr;} }
