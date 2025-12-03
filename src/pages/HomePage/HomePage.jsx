@@ -7,6 +7,8 @@ import Footer from '../../components/Footer/Footer';
 import Contact from "../../components/Contact/Contact";
 import About from '../../components/About/About';
 import { HashRouter, Routes, Route } from "react-router-dom";
+import sample1 from "../../assets/images/sample1.jpg"; // ✅ Correct import
+
 
 export default function HomePage() {
   return (
@@ -31,7 +33,7 @@ export default function HomePage() {
             </div>
 
             <div className="portfolio10-hero-image">
-              <img src="/images/sample1.jpg" alt="" />
+              <img src={sample1} alt="Hero" />  
             </div>
 
           </div>
